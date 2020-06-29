@@ -28,5 +28,7 @@ do aplicativo.
   * Access token
   * Access token secret
 
+![](https://github.com/Fabio2130/tokens_twitter/blob/master/twitter3.jpg?raw=true)
+
 
 
