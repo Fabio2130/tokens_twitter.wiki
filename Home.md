@@ -7,3 +7,15 @@
 * Clique no botão "Create an app".
 
 ![](https://github.com/Fabio2130/tokens_twitter/blob/master/twitter1.jpg?raw=true)
+
+* Completar os campos:
+  * App name - Nome para o aplicativo, um que ninguém tenha
+utilizado Twitter).
+  * Application description - Breve descrição da ferramenta,
+exemplo: "Feramenta de captura de dados do Twitter".
+  * Website URL - pagina publica do aplicativo
+https://twitter.com/username
+  * Tell us how this app will be used - descrição da finalidade
+do aplicativo.
+* Após criar o App deve-se criar o chave de acesso:
+ 
