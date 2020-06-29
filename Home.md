@@ -18,4 +18,13 @@ https://twitter.com/username
   * Tell us how this app will be used - descrição da finalidade
 do aplicativo.
 * Após criar o App deve-se criar o chave de acesso:
+
+![](https://github.com/Fabio2130/tokens_twitter/blob/master/twitter2.jpg?raw=true)
  
+* Obter os códigos:
+  * App
+  * API key
+  * API secret key
+  * Access token
+  * Access token secret
+
