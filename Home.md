@@ -30,5 +30,17 @@ do aplicativo.
 
 ![](https://github.com/Fabio2130/tokens_twitter/blob/master/twitter3.jpg)
 
+* Inserindo tokens de acesso:
+  * Clicar em abrir aba de configuração.
+  * Selecionar aba chaves.
+  * Inserir os códigos:
+  * App
+  * API key
+  * API secret key
+  * Access token
+  * Access token secret
+* Fechar a aba de configuração.
+
+![](https://github.com/Fabio2130/tokens_twitter/blob/master/insert_token.gif)
 
 
