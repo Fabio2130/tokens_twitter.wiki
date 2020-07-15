@@ -8,3 +8,8 @@ O gráfico de barras demonstra a frequência dos termos mais citados nos tweets.
 ![](https://github.com/Fabio2130/tokens_twitter/blob/master/plataforma3.jpg)
 
 O primeiro gráfico de sentimento é uma representação gráfica de 8 sentimentos sendo 4 positivos e 4 negativos, o segundo demonstra uma frequência de tweets positivos e negativos.
+
+***Digrafo***
+
+
+O gráfico de conexões identifica grupo de assuntos com base nas ligações das palavras e suas conexões sendo indicadas pelas setas. As setas com a coloração mais escura indicam uma forte conexão entre os termos.
